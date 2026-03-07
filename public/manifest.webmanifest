@@ -1,0 +1,10 @@
+{
+  "name": "FluxBoard",
+  "short_name": "FluxBoard",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f4f4f8",
+  "theme_color": "#4f46e5",
+  "icons": []
+}
+
